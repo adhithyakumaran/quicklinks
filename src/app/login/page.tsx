@@ -1,0 +1,2 @@
+import {Logo} from '@/components/logo';import AuthForm from '@/components/auth-form';import Link from 'next/link';
+export default function Login(){return <><header className="container nav"><Logo/><Link href="/" className="btn btnSmall">Back to home</Link></header><main className="container"><div className="authBox"><div className="eyebrow">Welcome back</div><h1 style={{marginTop:10}}>Hello again <span className="accent">♥</span></h1><p>Sign in to your workspace. All your links are right where you left them.</p><AuthForm/></div></main></>}

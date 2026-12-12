@@ -1,0 +1,1 @@
+import Link from 'next/link';import {Logo} from '@/components/logo';export default function NotFound(){return <main className="container" style={{textAlign:'center',padding:100}}><Logo/><h1 style={{fontSize:64}}>404</h1><h2>This link has wandered off.</h2><p className="muted">The file or page is unavailable.</p><Link className="btn btnPrimary" href="/">Go home</Link></main>}

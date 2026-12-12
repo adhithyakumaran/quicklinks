@@ -1,0 +1,1 @@
+import FileSettingsEditor from '@/components/file-settings';export default async function FileSettings({params}:{params:Promise<{id:string}>}){const {id}=await params;return <FileSettingsEditor id={id}/>}
